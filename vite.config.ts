@@ -14,4 +14,13 @@ export default defineConfig(({ mode }) => ({
       "@": path.resolve(__dirname, "./src"),
     },
   },
+  build: {
+    rollupOptions: {
+      input: {
+        main: path.resolve(__dirname, "index.html"),
+        services: path.resolve(__dirname, "services/index.html"),
+        ai: path.resolve(__dirname, "ai/index.html"),
+      },
+    },
+  },
 }));

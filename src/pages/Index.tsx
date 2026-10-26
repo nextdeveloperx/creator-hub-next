@@ -16,11 +16,14 @@ import { Closing } from '@/components/landing/Closing';
 import { About } from '@/components/landing/About';
 import { MobileCTA } from '@/components/home/MobileCTA';
 import { PublishedMaterials } from '@/components/shared/PublishedMaterials';
+import { usePageTitle } from '@/hooks/usePageTitle';
 import '@/styles/landing.css';
 
 export default function Index() {
   const { scrollYProgress } = useScroll();
   const progress = useSpring(scrollYProgress, { stiffness: 120, damping: 28, mass: 0.3 });
+
+  usePageTitle('NextDeveloper | Web, App & AI Development');
 
   // Lets the shared navbar/footer follow the wider home layout
   useEffect(() => {

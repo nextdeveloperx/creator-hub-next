@@ -1,5 +1,7 @@
 {
   "rewrites": [
+    { "source": "/services", "destination": "/services/index.html" },
+    { "source": "/ai", "destination": "/ai/index.html" },
     { "source": "/(.*)", "destination": "/index.html" }
   ]
 }

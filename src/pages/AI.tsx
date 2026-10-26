@@ -11,6 +11,7 @@ import { useNavigate } from 'react-router-dom';
 import { PaymentModal } from '@/components/shop/PaymentModal';
 import { OfferBadge } from '@/components/ai/OfferBadge';
 import { AIHeroSection } from '@/components/ai/AIHeroSection';
+import { usePageTitle } from '@/hooks/usePageTitle';
 import { AIInstallSection } from '@/components/ai/AIInstallSection';
 import { AIAppDownloadSection } from '@/components/ai/AIAppDownloadSection';
 import { AIPcDownloadSection } from '@/components/ai/AIPcDownloadSection';
@@ -214,6 +215,7 @@ function AICard({ product, displayPrice, strikePrice, index, onBuy, processing, 
 }
 
 export default function AI() {
+  usePageTitle('AI Assistants | NextDeveloper — Web, App & AI Development');
   const { handlePurchaseWithDetails, processing } = useRazorpay();
   const { products, loading: productsLoading } = useAIProducts();
   const { promotion } = useActivePromotion('ai_products');

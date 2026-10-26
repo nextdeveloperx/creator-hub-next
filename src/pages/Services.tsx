@@ -14,6 +14,7 @@ import { supabase } from '@/integrations/supabase/client';
 import { z } from 'zod';
 import { Loader2 } from 'lucide-react';
 import { PublishedMaterials } from '@/components/shared/PublishedMaterials';
+import { usePageTitle } from '@/hooks/usePageTitle';
 
 const fadeUp = {
   hidden: { opacity: 0, y: 30 },
@@ -96,6 +97,7 @@ const processSteps = [
 ];
 
 export default function Services() {
+  usePageTitle('Services | NextDeveloper — Web, App & AI Development');
   const [form, setForm] = useState({ name: '', email: '', projectType: '', budget: '', message: '' });
   const [isSubmitting, setIsSubmitting] = useState(false);
 
