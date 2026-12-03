@@ -1,7 +1,10 @@
 import { Layout } from '@/components/layout/Layout';
+import { usePageTitle } from '@/hooks/usePageTitle';
 import { business, businessAddress } from '@/lib/business';
 
 export default function Terms() {
+  usePageTitle('Terms | NextDeveloper');
+
   return (
     <Layout>
       <div className="container mx-auto px-4 py-16 min-h-screen">

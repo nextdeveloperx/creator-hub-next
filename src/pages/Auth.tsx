@@ -3,6 +3,7 @@ import { BusinessLine } from '@/components/layout/BusinessLine';
 import { getSafeErrorMessage } from '@/lib/safeError';
 import { useNavigate, useSearchParams } from 'react-router-dom';
 import { useAuth } from '@/lib/auth';
+import { usePageTitle } from '@/hooks/usePageTitle';
 import { supabase } from '@/integrations/supabase/client';
 import { Input } from '@/components/ui/input';
 import { useToast } from '@/hooks/use-toast';
@@ -27,6 +28,7 @@ const features = [
 ];
 
 export default function Auth() {
+  usePageTitle('Sign in | NextDeveloper');
   const [searchParams] = useSearchParams();
   const [isSignUp, setIsSignUp] = useState(searchParams.get('mode') === 'signup');
   const [email, setEmail] = useState('');
