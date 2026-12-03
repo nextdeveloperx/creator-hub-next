@@ -12,6 +12,8 @@ const navLinks = [
   { href: '/ai', label: 'AI' },
   { href: '/shop', label: 'Shop' },
   { href: '/support', label: 'Support' },
+  { href: '/about', label: 'About' },
+  { href: '/contact', label: 'Contact' },
   { href: '/membership', label: 'Membership' },
 ];
 
@@ -32,8 +34,8 @@ export function Navbar() {
         <div className="flex items-center justify-between h-16">
           {/* Logo */}
           <Link to="/" className="flex items-center gap-2 group">
-            <img src="/logo.png" alt="Next Developer logo" className="w-9 h-9 rounded-lg object-contain" />
-            <span className="text-xl font-bold glow-text">Next Developer</span>
+            <img src="/logo.png" alt="NextDeveloper logo" className="w-9 h-9 rounded-lg object-contain" />
+            <span className="text-xl font-bold glow-text">NextDeveloper</span>
           </Link>
 
           {/* Desktop Navigation */}

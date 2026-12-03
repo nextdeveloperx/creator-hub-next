@@ -1,5 +1,6 @@
 import { useLocation } from "react-router-dom";
 import { useEffect } from "react";
+import { BusinessLine } from "@/components/layout/BusinessLine";
 
 const NotFound = () => {
   const location = useLocation();
@@ -9,7 +10,7 @@ const NotFound = () => {
   }, [location.pathname]);
 
   return (
-    <div className="flex min-h-screen items-center justify-center bg-muted">
+    <div className="flex min-h-screen flex-col items-center justify-center bg-muted px-4">
       <div className="text-center">
         <h1 className="mb-4 text-4xl font-bold">404</h1>
         <p className="mb-4 text-xl text-muted-foreground">Oops! Page not found</p>
@@ -17,6 +18,7 @@ const NotFound = () => {
           Return to Home
         </a>
       </div>
+      <BusinessLine className="mt-8 max-w-md text-center text-xs" />
     </div>
   );
 };

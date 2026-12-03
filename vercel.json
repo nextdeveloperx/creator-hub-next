@@ -2,6 +2,8 @@
   "rewrites": [
     { "source": "/services", "destination": "/services/index.html" },
     { "source": "/ai", "destination": "/ai/index.html" },
+    { "source": "/about", "destination": "/about/index.html" },
+    { "source": "/contact", "destination": "/contact/index.html" },
     { "source": "/(.*)", "destination": "/index.html" }
   ]
 }

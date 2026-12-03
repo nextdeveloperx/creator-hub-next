@@ -1,4 +1,5 @@
 import { useState, useEffect } from 'react';
+import { BusinessLine } from '@/components/layout/BusinessLine';
 import { getSafeErrorMessage } from '@/lib/safeError';
 import { useNavigate, useSearchParams } from 'react-router-dom';
 import { useAuth } from '@/lib/auth';
@@ -58,7 +59,7 @@ export default function Auth() {
         }
         const { error } = await signUp(email, password, fullName);
         if (error) throw error;
-        toast({ title: 'Account created!', description: 'Welcome to Next Developer!' });
+        toast({ title: 'Account created!', description: 'Welcome to NextDeveloper!' });
       } else {
         const result = signInSchema.safeParse({ email, password });
         if (!result.success) {
@@ -110,7 +111,7 @@ export default function Auth() {
   };
 
   return (
-    <div className="min-h-screen flex items-center justify-center p-4 bg-background relative overflow-hidden">
+    <div className="min-h-screen flex flex-col items-center justify-center p-4 bg-background relative overflow-hidden">
       {/* Animated background */}
       <div className="absolute inset-0 pointer-events-none">
         <div className="absolute top-[10%] left-[5%] w-96 h-96 bg-primary/8 rounded-full blur-[120px] animate-[pulse_5s_ease-in-out_infinite]" />
@@ -194,7 +195,7 @@ export default function Auth() {
             transition={{ delay: 0.5 }}
             className="relative z-10 mt-8 text-center"
           >
-            <h2 className="text-xl font-bold text-foreground mb-2">Next Developer</h2>
+            <h2 className="text-xl font-bold text-foreground mb-2">NextDeveloper</h2>
             <p className="text-muted-foreground text-sm mb-6">Build. Ship. Scale. 🚀</p>
 
             <div className="space-y-3">
@@ -242,7 +243,7 @@ export default function Auth() {
                   {isForgotPassword ? 'Reset Password' : isSignUp ? 'Create Account' : 'Welcome Back'}
                 </h1>
                 <p className="text-muted-foreground text-sm mt-1">
-                  {isForgotPassword ? "Enter your email and we'll send a reset link" : isSignUp ? 'Join the Next Developer community' : 'Sign in to continue your journey'}
+                  {isForgotPassword ? "Enter your email and we'll send a reset link" : isSignUp ? 'Join the NextDeveloper community' : 'Sign in to continue your journey'}
                 </p>
               </div>
 
@@ -395,6 +396,7 @@ export default function Auth() {
           </div>
         </div>
       </motion.div>
+      <BusinessLine className="relative mt-6 max-w-md text-center text-xs" />
     </div>
   );
 }

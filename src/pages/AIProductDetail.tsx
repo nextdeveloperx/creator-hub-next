@@ -196,7 +196,7 @@ export default function AIProductDetail() {
               )}
               <div className="min-w-0 flex-1">
                 <h1 className="text-2xl md:text-4xl font-bold text-foreground leading-tight">{product.name}</h1>
-                <p className="text-sm font-semibold mt-1" style={{ color: product.gradient_to }}>Next Developer</p>
+                <p className="text-sm font-semibold mt-1" style={{ color: product.gradient_to }}>NextDeveloper</p>
                 <p className="text-xs text-muted-foreground mt-1">{product.badge} · {product.category}</p>
               </div>
             </div>

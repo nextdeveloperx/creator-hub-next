@@ -64,7 +64,7 @@ export function useRazorpay() {
         key: RAZORPAY_KEY_ID,
         amount: price * 100,
         currency: 'INR',
-        name: 'Next Developer',
+        name: 'NextDeveloper',
         description: productName,
         order_id: orderData.order_id,
         handler: async (response: any) => {

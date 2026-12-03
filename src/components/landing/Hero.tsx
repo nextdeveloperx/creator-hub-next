@@ -65,19 +65,20 @@ export function Hero() {
             AI assistants, templates and services
           </motion.p>
 
-          <h1 className="lp-display mt-7 text-[clamp(2.9rem,7.2vw,6.75rem)]" aria-label="Next Developer">
-            {WORDS.map((w, i) => (
-              <span key={w} className="block overflow-hidden pb-[0.1em]" aria-hidden="true">
+          <h1 className="lp-display mt-7 whitespace-nowrap text-[clamp(2.1rem,9vw,5rem)] lg:text-[clamp(3rem,5.4vw,5.5rem)]" aria-label="NextDeveloper">
+            <span className="block overflow-hidden pb-[0.1em]" aria-hidden="true">
+              {WORDS.map((w, i) => (
                 <motion.span
-                  className={`block ${i === 1 ? 'lp-gradient-text lp-shine' : ''}`}
+                  key={w}
+                  className={`inline-block ${i === 1 ? 'lp-gradient-text lp-shine' : ''}`}
                   initial={reduce ? false : { y: '115%', rotate: 4 }}
                   animate={{ y: 0, rotate: 0 }}
                   transition={{ duration: 1.05, delay: 0.15 + i * 0.14, ease: [0.22, 1, 0.36, 1] }}
                 >
                   {w}
                 </motion.span>
-              </span>
-            ))}
+              ))}
+            </span>
           </h1>
 
           <motion.p

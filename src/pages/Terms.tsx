@@ -1,4 +1,5 @@
 import { Layout } from '@/components/layout/Layout';
+import { business, businessAddress } from '@/lib/business';
 
 export default function Terms() {
   return (
@@ -6,12 +7,18 @@ export default function Terms() {
       <div className="container mx-auto px-4 py-16 min-h-screen">
         <div className="max-w-3xl mx-auto">
           <h1 className="text-4xl font-bold mb-8 glow-text">Terms of Service</h1>
-          
+
+          <p className="text-foreground mb-8">
+            These terms are between you and {business.name}, {businessAddress}. Questions:{' '}
+            <a href={`mailto:${business.email}`} className="text-primary underline underline-offset-2">{business.email}</a>,{' '}
+            <a href={business.phoneHref} className="text-primary underline underline-offset-2">{business.phoneDisplay}</a>.
+          </p>
+
           <div className="space-y-8 text-muted-foreground">
             <section>
               <h2 className="text-2xl font-semibold text-foreground mb-4">1. Acceptance of Terms</h2>
               <p>
-                By accessing and using Next Developer, you accept and agree to be bound by these 
+                By accessing and using NextDeveloper, you accept and agree to be bound by these 
                 Terms of Service. If you do not agree to these terms, please do not use our services.
               </p>
             </section>
@@ -30,7 +37,7 @@ export default function Terms() {
             <section>
               <h2 className="text-2xl font-semibold text-foreground mb-4">3. Intellectual Property</h2>
               <p>
-                All content, templates, and materials available through Next Developer are protected 
+                All content, templates, and materials available through NextDeveloper are protected 
                 by intellectual property rights. Purchasing a product grants you a license to use it 
                 according to the specified license terms, but does not transfer ownership.
               </p>
@@ -56,7 +63,7 @@ export default function Terms() {
             <section>
               <h2 className="text-2xl font-semibold text-foreground mb-4">6. Limitation of Liability</h2>
               <p>
-                Next Developer shall not be liable for any indirect, incidental, special, 
+                NextDeveloper shall not be liable for any indirect, incidental, special, 
                 consequential, or punitive damages resulting from your use or inability to use 
                 the services.
               </p>

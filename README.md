@@ -1,6 +1,6 @@
 # Creator Hub
 
-Next Developer's site — AI assistants, digital products, and creator resources.
+NextDeveloper's site — AI assistants, digital products, and creator resources.
 
 ## Tech stack
 

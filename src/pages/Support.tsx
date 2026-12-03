@@ -118,6 +118,10 @@ export default function Support() {
                 <p className="lp-lead mt-6 text-muted-foreground">
                   Your support pays for free tutorials, open-source tools and resources for developers who are just getting started.
                 </p>
+                <p className="mt-4 text-sm text-muted-foreground">
+                  Payments on this page go to NextDeveloper. They are voluntary and fund free tutorials and tools. For questions write to{' '}
+                  <a href="mailto:nextdeveloperx@gmail.com" className="underline underline-offset-2 hover:text-primary">nextdeveloperx@gmail.com</a>.
+                </p>
               </motion.div>
 
               <h2 className="lp-title mt-10 mb-4">What your support funds</h2>
@@ -169,7 +173,7 @@ export default function Support() {
                     <img src={logo} alt="" className="w-14 h-14 rounded-full ring-2 ring-[hsl(var(--lp-violet))] ring-offset-2 ring-offset-card" />
                     <div className="min-w-0">
                       <p className="font-bold text-lg flex items-center gap-1.5">
-                        Next Developer
+                        NextDeveloper
                         <BadgeCheck className="w-5 h-5 text-[hsl(var(--lp-cyan))]" aria-label="Verified creator" />
                       </p>
                       <p className="text-sm text-muted-foreground">Full-stack developer and creator</p>
@@ -340,7 +344,7 @@ export default function Support() {
                 <blockquote className="text-sm text-muted-foreground italic leading-relaxed">
                   “Every contribution, no matter how small, helps me keep creating free resources and tools for developers worldwide.”
                 </blockquote>
-                <figcaption className="text-xs text-muted-foreground mt-2">Next Developer</figcaption>
+                <figcaption className="text-xs text-muted-foreground mt-2">NextDeveloper</figcaption>
               </figure>
             </motion.div>
           </div>

@@ -33,7 +33,7 @@ export function Story() {
               <div className="absolute -inset-10 rounded-full blur-3xl opacity-30" style={{ background: 'var(--lp-grad)' }} aria-hidden="true" />
               <img
                 src={creatorProfile}
-                alt="Creator of Next Developer"
+                alt="Creator of NextDeveloper"
                 className="relative w-full h-full rounded-full object-cover bg-card border-4 border-background"
                 loading="lazy"
               />
@@ -49,7 +49,7 @@ export function Story() {
 
           <div className="lg:col-span-8">
             <h2 className="lp-h2 !text-[clamp(1.9rem,3.6vw,3.4rem)]">
-              Why I built <span className="lp-gradient-text">Next Developer</span>
+              Why I built <span className="lp-gradient-text">NextDeveloper</span>
             </h2>
 
             <blockquote className="mt-7 border-l-2 pl-5 text-lg sm:text-xl leading-relaxed text-foreground/90" style={{ borderColor: 'hsl(var(--lp-cyan))' }}>

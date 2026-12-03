@@ -335,7 +335,7 @@ export const LoadingScreen = ({ onComplete }: { onComplete: () => void }) => {
               animate={shouldReduceMotion ? undefined : { scale: [1, 1.06, 1] }}
               transition={{ duration: 2.4, repeat: Infinity, ease: 'easeInOut' }}
             >
-              <img src="/logo.png" alt="Next Developer" className="w-[78%] h-[78%] object-contain rounded-lg" />
+              <img src="/logo.png" alt="NextDeveloper" className="w-[78%] h-[78%] object-contain rounded-lg" />
             </motion.div>
           </motion.div>
         </div>
@@ -353,7 +353,7 @@ export const LoadingScreen = ({ onComplete }: { onComplete: () => void }) => {
 
         {/* Brand */}
         <h1 className="text-lg sm:text-xl font-bold tracking-[0.3em] mb-3 text-white/90">
-          NEXT DEVELOPER
+          NEXTDEVELOPER
         </h1>
 
         {/* Stage label */}

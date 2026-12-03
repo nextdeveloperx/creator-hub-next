@@ -20,6 +20,8 @@ export default defineConfig(({ mode }) => ({
         main: path.resolve(__dirname, "index.html"),
         services: path.resolve(__dirname, "services/index.html"),
         ai: path.resolve(__dirname, "ai/index.html"),
+        about: path.resolve(__dirname, "about/index.html"),
+        contact: path.resolve(__dirname, "contact/index.html"),
       },
     },
   },

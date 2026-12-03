@@ -1,5 +1,6 @@
 import { Layout } from '@/components/layout/Layout';
 import { AlertTriangle } from 'lucide-react';
+import { business, businessAddress } from '@/lib/business';
 
 export default function Refund() {
   return (
@@ -11,6 +12,12 @@ export default function Refund() {
             <h1 className="text-4xl font-bold glow-text">No Refund Policy</h1>
           </div>
           
+          <p className="text-foreground mb-8">
+            These terms are between you and {business.name}, {businessAddress}. Questions:{' '}
+            <a href={`mailto:${business.email}`} className="text-primary underline underline-offset-2">{business.email}</a>,{' '}
+            <a href={business.phoneHref} className="text-primary underline underline-offset-2">{business.phoneDisplay}</a>.
+          </p>
+
           <div className="p-6 bg-destructive/10 border border-destructive/30 rounded-lg mb-8">
             <p className="text-lg font-semibold text-destructive text-center">
               ⚠️ IMPORTANT: ALL SALES ARE FINAL. NO REFUNDS UNDER ANY CIRCUMSTANCES.
@@ -69,6 +76,15 @@ export default function Refund() {
               <p className="text-destructive font-medium">
                 There are NO exceptions to our no refund policy. This policy applies to all customers 
                 and all situations without exception.
+              </p>
+            </section>
+
+            <section>
+              <h2 className="text-2xl font-semibold text-foreground mb-4">How to ask for a refund</h2>
+              <p>
+                To ask for a refund, email{' '}
+                <a href={`mailto:${business.email}`} className="text-primary underline underline-offset-2">{business.email}</a>{' '}
+                with your order reference and the email you used to buy. We reply within two working days.
               </p>
             </section>
 
