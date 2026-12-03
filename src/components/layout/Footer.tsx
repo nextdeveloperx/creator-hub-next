@@ -1,5 +1,6 @@
 import { Link, useLocation } from 'react-router-dom';
-import { Github, Youtube, Linkedin, Sparkles } from 'lucide-react';
+import { Github, Youtube, Sparkles } from 'lucide-react';
+import { BusinessLine } from './BusinessLine';
 
 export function Footer() {
   const location = useLocation();
@@ -17,21 +18,18 @@ export function Footer() {
         <div className="grid grid-cols-1 md:grid-cols-4 gap-8">
           <div className="space-y-4">
             <Link to="/" className="flex items-center gap-2 group">
-              <img src="/logo.png" alt="Next Developer logo" className="w-9 h-9 rounded-lg object-contain group-hover:shadow-lg group-hover:shadow-primary/25 transition-shadow" />
-              <span className="text-xl font-bold glow-text">Next Developer</span>
+              <img src="/logo.png" alt="NextDeveloper logo" className="w-9 h-9 rounded-lg object-contain group-hover:shadow-lg group-hover:shadow-primary/25 transition-shadow" />
+              <span className="text-xl font-bold glow-text">NextDeveloper</span>
             </Link>
             <p className="text-muted-foreground text-sm">
               Learn. Build. Grow. Your journey to becoming a better developer starts here.
             </p>
             <div className="flex gap-4">
-              <a href="https://github.com" target="_blank" rel="noopener noreferrer" className="text-muted-foreground hover:text-primary hover:scale-110 transition-all">
+              <a href="https://github.com/nextdeveloperx" target="_blank" rel="noopener noreferrer" className="text-muted-foreground hover:text-primary hover:scale-110 transition-all">
                 <Github className="w-5 h-5" />
               </a>
-              <a href="https://youtube.com" target="_blank" rel="noopener noreferrer" className="text-muted-foreground hover:text-destructive hover:scale-110 transition-all">
+              <a href="https://www.youtube.com/@next_developer" target="_blank" rel="noopener noreferrer" className="text-muted-foreground hover:text-destructive hover:scale-110 transition-all">
                 <Youtube className="w-5 h-5" />
-              </a>
-              <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer" className="text-muted-foreground hover:text-primary hover:scale-110 transition-all">
-                <Linkedin className="w-5 h-5" />
               </a>
             </div>
           </div>
@@ -41,6 +39,8 @@ export function Footer() {
             <ul className="space-y-2">
               <li><Link to="/services" className={linkClass('/services')}>Services</Link></li>
               <li><Link to="/support" className={linkClass('/support')}>Support Me</Link></li>
+              <li><Link to="/about" className={linkClass('/about')}>About</Link></li>
+              <li><Link to="/contact" className={linkClass('/contact')}>Contact</Link></li>
               <li><Link to="/membership" className={linkClass('/membership')}>Membership</Link></li>
               <li><Link to="/shop" className={linkClass('/shop')}>Shop</Link></li>
             </ul>
@@ -67,13 +67,15 @@ export function Footer() {
 
         <div className="border-t border-border mt-8 pt-8 flex flex-col md:flex-row items-center justify-between gap-4">
           <p className="text-muted-foreground text-sm">
-            © 2026 Next Developer. All rights reserved.
+            © 2026 NextDeveloper. All rights reserved.
           </p>
           <p className="text-muted-foreground text-sm flex items-center gap-2">
             <Sparkles className="w-4 h-4 text-primary" />
             Crafted to help you become a top 1% developer.
           </p>
         </div>
+
+        <BusinessLine className="mt-6 text-center" />
       </div>
     </footer>
   );

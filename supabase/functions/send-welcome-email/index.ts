@@ -53,7 +53,7 @@ serve(async (req) => {
       body: JSON.stringify({
         from: "NextDeveloper <noreply@nextdeveloper.in>",
         to: [email],
-        subject: "Welcome to Next Developer 🚀",
+        subject: "Welcome to NextDeveloper 🚀",
         html: htmlBody,
       }),
     });

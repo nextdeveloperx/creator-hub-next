@@ -29,6 +29,8 @@ import NotFound from "./pages/NotFound";
 import Privacy from "./pages/Privacy";
 import Terms from "./pages/Terms";
 import Refund from "./pages/Refund";
+import About from "./pages/About";
+import Contact from "./pages/Contact";
 import Blog from "./pages/Blog";
 import Tutorials from "./pages/Tutorials";
 import Docs from "./pages/Docs";
@@ -60,6 +62,8 @@ const App = () => {
               <Route path="/auth" element={<Auth />} />
               <Route path="/reset-password" element={<ResetPassword />} />
               <Route path="/support" element={<Support />} />
+              <Route path="/about" element={<About />} />
+              <Route path="/contact" element={<Contact />} />
               <Route path="/membership" element={<Membership />} />
               <Route path="/ai" element={<AI />} />
               <Route path="/ai/:slug" element={<AIProductDetail />} />

@@ -1,6 +1,6 @@
 -- ============================================================
 -- SUPABASE DATABASE SETUP - Full Schema Documentation
--- Project: Next Developer
+-- Project: NextDeveloper
 -- Last verified against live DB: 2026-03-02
 -- ============================================================
 

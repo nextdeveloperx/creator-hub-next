@@ -1,4 +1,5 @@
 import { useState, useEffect } from 'react';
+import { BusinessLine } from '@/components/layout/BusinessLine';
 import { useNavigate } from 'react-router-dom';
 import { supabase } from '@/integrations/supabase/client';
 import { Input } from '@/components/ui/input';
@@ -67,7 +68,7 @@ export default function ResetPassword() {
   if (!isValid) return null;
 
   return (
-    <div className="min-h-screen flex items-center justify-center p-4 bg-background relative overflow-hidden">
+    <div className="min-h-screen flex flex-col items-center justify-center p-4 bg-background relative overflow-hidden">
       {/* Background */}
       <div className="absolute inset-0 pointer-events-none">
         <div className="absolute top-[10%] left-[5%] w-96 h-96 bg-primary/8 rounded-full blur-[120px] animate-[pulse_5s_ease-in-out_infinite]" />
@@ -148,6 +149,7 @@ export default function ResetPassword() {
           </motion.button>
         </form>
       </motion.div>
+      <BusinessLine className="relative mt-6 max-w-md text-center text-xs" />
     </div>
   );
 }

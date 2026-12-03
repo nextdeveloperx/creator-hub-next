@@ -48,7 +48,7 @@ export default function Docs() {
         <div className="max-w-5xl mx-auto">
           <h1 className="text-4xl font-bold mb-4 glow-text">Documentation</h1>
           <p className="text-muted-foreground mb-12">
-            Everything you need to know about using Next Developer products and services.
+            Everything you need to know about using NextDeveloper products and services.
           </p>
           
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">

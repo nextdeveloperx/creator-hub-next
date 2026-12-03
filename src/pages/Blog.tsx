@@ -45,7 +45,7 @@ export default function Blog() {
         <div className="max-w-4xl mx-auto">
           <h1 className="text-4xl font-bold mb-4 glow-text">Blog</h1>
           <p className="text-muted-foreground mb-12">
-            Insights, tutorials, and updates from the Next Developer community.
+            Insights, tutorials, and updates from the NextDeveloper community.
           </p>
           
           <div className="space-y-6">
