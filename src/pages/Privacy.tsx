@@ -41,8 +41,11 @@ export default function Privacy() {
                 <li>
                   <strong className="text-foreground">Orders and membership:</strong> what you buy or subscribe to,
                   the amount, date and payment status, and the payment reference from our payment provider. At
-                  checkout you also enter a name and a mobile number, which are passed to our payment provider to
-                  process the payment. <strong className="text-foreground">We do not see or store your card or UPI
+                  checkout you also enter a name and a mobile number. The mobile number is sent to Razorpay for the
+                  payment and is not stored in our database. When a payment succeeds we also get a Telegram
+                  notification that shows your name, mobile number, product, amount and payment reference, and for
+                  products delivered through Telegram the confirmation page opens a chat with us with the same
+                  details filled in. <strong className="text-foreground">We do not see or store your card or UPI
                   details.</strong>
                 </li>
                 <li>
@@ -98,6 +101,10 @@ export default function Privacy() {
                   loaded on our pages, and Razorpay handles your payment details under its own privacy policy.
                 </li>
                 <li>
+                  <strong className="text-foreground">Telegram:</strong> receives the payment notification and the
+                  chat message described above.
+                </li>
+                <li>
                   <strong className="text-foreground">Resend:</strong> sends our emails, such as the newsletter welcome
                   email and inquiry messages.
                 </li>
@@ -120,7 +127,7 @@ export default function Privacy() {
               <h2 className={h2}>5. How long we keep it</h2>
               <p>
                 Account data until you ask us to delete the account. Order records for as long as Indian tax and
-                accounting rules require. Newsletter data until you unsubscribe. Messages for up to 24 months.
+                accounting rules require. Newsletter data until you unsubscribe. Messages for as long as needed to answer you.
               </p>
             </section>
 
