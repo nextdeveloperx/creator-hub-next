@@ -4,7 +4,7 @@ import { GlowButton } from '@/components/ui/GlowButton';
 import { motion } from 'framer-motion';
 import {
   Globe, ShoppingCart, Bot, Layers, LayoutDashboard, Cog,
-  MessageCircle, Mail, Linkedin, ArrowRight, Check, Send,
+  MessageCircle, Mail, ArrowRight, Check, Send,
   ChevronRight
 } from 'lucide-react';
 import founderImg from '@/assets/founder.jpg';
@@ -401,11 +401,6 @@ export default function Services() {
                     Krishna is a full-stack developer and AI system architect building scalable digital platforms and intelligent automation systems.
                   </p>
                   <div className="flex flex-wrap justify-center md:justify-start gap-3">
-                    <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer">
-                      <GlowButton variant="outline" size="sm">
-                        <Linkedin className="w-4 h-4" /> LinkedIn
-                      </GlowButton>
-                    </a>
                     <a href="mailto:hello@nextdeveloper.com">
                       <GlowButton variant="outline" size="sm">
                         <Mail className="w-4 h-4" /> Email

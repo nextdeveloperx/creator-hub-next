@@ -1,5 +1,5 @@
 import { Link, useLocation } from 'react-router-dom';
-import { Github, Youtube, Linkedin, Sparkles } from 'lucide-react';
+import { Github, Youtube, Sparkles } from 'lucide-react';
 import { BusinessLine } from './BusinessLine';
 
 export function Footer() {
@@ -25,14 +25,11 @@ export function Footer() {
               Learn. Build. Grow. Your journey to becoming a better developer starts here.
             </p>
             <div className="flex gap-4">
-              <a href="https://github.com" target="_blank" rel="noopener noreferrer" className="text-muted-foreground hover:text-primary hover:scale-110 transition-all">
+              <a href="https://github.com/nextdeveloperx" target="_blank" rel="noopener noreferrer" className="text-muted-foreground hover:text-primary hover:scale-110 transition-all">
                 <Github className="w-5 h-5" />
               </a>
-              <a href="https://youtube.com" target="_blank" rel="noopener noreferrer" className="text-muted-foreground hover:text-destructive hover:scale-110 transition-all">
+              <a href="https://www.youtube.com/@next_developer" target="_blank" rel="noopener noreferrer" className="text-muted-foreground hover:text-destructive hover:scale-110 transition-all">
                 <Youtube className="w-5 h-5" />
-              </a>
-              <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer" className="text-muted-foreground hover:text-primary hover:scale-110 transition-all">
-                <Linkedin className="w-5 h-5" />
               </a>
             </div>
           </div>
