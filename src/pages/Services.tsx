@@ -206,7 +206,7 @@ export default function Services() {
                 Start Your Project <ArrowRight className="w-5 h-5" />
               </GlowButton>
             </a>
-            <a href="https://wa.me/919866994058?text=Hi%2C%20I%20want%20to%20discuss%20a%20project" target="_blank" rel="noopener noreferrer">
+            <a href="https://wa.me/916202560540?text=Hi%2C%20I%20want%20to%20discuss%20a%20project" target="_blank" rel="noopener noreferrer">
               <GlowButton variant="outline" size="lg">
                 <MessageCircle className="w-5 h-5" />
                 WhatsApp Consultation
@@ -401,7 +401,7 @@ export default function Services() {
                     Krishna is a full-stack developer and AI system architect building scalable digital platforms and intelligent automation systems.
                   </p>
                   <div className="flex flex-wrap justify-center md:justify-start gap-3">
-                    <a href="mailto:hello@nextdeveloper.com">
+                    <a href="mailto:nextdeveloperx@gmail.com">
                       <GlowButton variant="outline" size="sm">
                         <Mail className="w-4 h-4" /> Email
                       </GlowButton>
@@ -430,12 +430,12 @@ export default function Services() {
 
           <div className="max-w-2xl mx-auto">
             <div className="flex flex-wrap justify-center gap-4 mb-10">
-              <a href="https://wa.me/919866994058?text=Hi%2C%20I%20want%20to%20discuss%20a%20project" target="_blank" rel="noopener noreferrer">
+              <a href="https://wa.me/916202560540?text=Hi%2C%20I%20want%20to%20discuss%20a%20project" target="_blank" rel="noopener noreferrer">
                 <GlowButton size="lg">
                   <MessageCircle className="w-5 h-5" /> WhatsApp
                 </GlowButton>
               </a>
-              <a href="mailto:hello@nextdeveloper.com">
+              <a href="mailto:nextdeveloperx@gmail.com">
                 <GlowButton variant="secondary" size="lg">
                   <Mail className="w-5 h-5" /> Email Us
                 </GlowButton>

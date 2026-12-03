@@ -9,6 +9,7 @@ import { Aurora } from '@/components/landing/Aurora';
 import { AnimatedStat } from '@/components/home/AnimatedStat';
 import { PublishedMaterials } from '@/components/shared/PublishedMaterials';
 import { useRazorpay } from '@/hooks/useRazorpay';
+import { usePageTitle } from '@/hooks/usePageTitle';
 import { useLandingReducedMotion } from '@/hooks/useLandingMotion';
 import { usePublicStats } from '@/hooks/usePublicStats';
 import logo from '/logo.png';
@@ -34,6 +35,7 @@ const MAX_AMOUNT = 100000;
 type Errors = { name?: string; mobile?: string; amount?: string };
 
 export default function Support() {
+  usePageTitle('Support | NextDeveloper');
   const reduce = useLandingReducedMotion();
   const uid = useId();
   const { stats: live, ready } = usePublicStats();
