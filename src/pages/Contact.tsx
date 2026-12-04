@@ -1,6 +1,6 @@
 import { Layout } from '@/components/layout/Layout';
 import { usePageTitle } from '@/hooks/usePageTitle';
-import { business, businessAddress } from '@/lib/business';
+import { business } from '@/lib/business';
 
 export default function Contact() {
   usePageTitle('Contact | NextDeveloper');
@@ -22,15 +22,6 @@ export default function Contact() {
                 <a href={`mailto:${business.email}`} className="text-primary underline underline-offset-2">
                   {business.email}
                 </a>
-              </p>
-              <p>
-                <strong className="text-foreground">Phone:</strong>{' '}
-                <a href={business.phoneHref} className="text-primary underline underline-offset-2">
-                  {business.phoneDisplay}
-                </a>
-              </p>
-              <p>
-                <strong className="text-foreground">Address:</strong> {business.name}, {businessAddress}
               </p>
             </address>
 
